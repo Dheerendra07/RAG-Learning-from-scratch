@@ -1,0 +1,11 @@
+{
+  "name": "rag-learning",
+  "version": "1.0.0",
+  "description": "Complete Guide to RAG (Retrieval-Augmented Generation) & AI PDF Teacher\r Welcome to the comprehensive guide on RAG (Retrieval-Augmented Generation). This repository not only explains the core architecture of RAG from scratch but also demonstrates how to implement it in real-world applications like an AI PDF Teacher or a Smart Quiz Generator.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC"
+}
